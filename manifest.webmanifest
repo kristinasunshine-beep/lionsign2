@@ -1,0 +1,60 @@
+{
+  "id": "./",
+  "name": "BIOSPECTRA RED",
+  "short_name": "BIOSPECTRA",
+  "description": "Autorski BIOSPECTRA LED sistemi. Istražite proizvode, materijale i svetlosnu tehnologiju.",
+  "lang": "sr-Latn",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone"
+  ],
+  "background_color": "#F7F6F2",
+  "theme_color": "#F7F6F2",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "icons/icon-192.png?v=28",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png?v=28",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/maskable-512.png?v=28",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "BIOSPECTRA LED sistem",
+      "short_name": "Lampa",
+      "url": "./index.html",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png?v=28",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "BIOSPECTRA PET",
+      "short_name": "PET",
+      "url": "./BIOSPECTRA_PET_R08.html",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png?v=28",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
