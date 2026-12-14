@@ -215,7 +215,7 @@
           "name": "Where does a project start?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Start with the area closest to your need and use the contact form to tell us what you are working on. If the brief crosses disciplines, we define the right combination after the first review."
+            "text": "Start with the area closest to your need and contact us directly to tell us what you are working on. If the brief crosses disciplines, we define the right combination after the first review."
           }
         },
         {
@@ -809,80 +809,47 @@ section { padding: 100px 80px; position: relative; box-sizing: border-box; }
 .cta-section .section-title { font-size: clamp(44px, 6.8vw, 100px); max-width: 850px; margin: 0 auto 16px; }
 .cta-section .section-label { margin-bottom: 32px; }
 
-/* FORM */
-.form-wrap {
-  max-width: 520px; margin: 60px auto 0;
-  border: 1px solid var(--border-gold);
-  padding: 40px; background: var(--bg);
-  position: relative;
-  clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 14px 100%, 0 calc(100% - 14px));
-  box-sizing: border-box;
-  width: 100%;
+/* DIRECT CONTACT — LIONSIGN / no form or external submission service */
+.contact-direct {
+  position: relative; width: 100%; max-width: 760px; margin: 48px auto 0;
+  text-align: left;
 }
-.form-wrap input {
-  width: 100%; padding: 16px 20px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  color: var(--ink);
-  font-family: 'Space Grotesk', sans-serif; font-size: 13px;
-  font-weight: 700; letter-spacing: 2px; text-transform: uppercase;
-  margin-bottom: 14px; outline: none;
-  transition: border-color .2s, background .2s;
-  -webkit-appearance: none; border-radius: 0;
+.contact-direct-head {
+  display:flex; align-items:center; justify-content:space-between; gap:12px;
+  border-bottom:1px solid var(--border); padding-bottom:13px; margin-bottom:13px;
+  font:700 11px/1.4 'Space Grotesk',sans-serif; letter-spacing:.15em;
+  text-transform:uppercase; color:var(--ink);
 }
-.form-wrap input::placeholder { color: var(--ink-faint); }
-.form-wrap input:focus { border-color: var(--red); background: rgba(192,57,43,0.03); }
-
-.package-select { position: relative; margin-bottom: 14px; }
-.package-select-trigger {
-  width: 100%; padding: 16px 20px;
-  background: var(--surface); border: 1px solid var(--border);
-  color: var(--ink-mid);
-  font-family: 'Barlow Condensed', sans-serif; font-size: 18px;
-  font-weight: 700; letter-spacing: 3px; text-transform: uppercase;
-  display: flex; align-items: center; justify-content: space-between;
-  cursor: none; text-align: left;
-  transition: border-color .2s, background .2s;
+.contact-direct-head span {color:var(--ink-mid); font-weight:500; letter-spacing:.06em; text-transform:none}
+.contact-direct-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.contact-direct-link {
+  display:flex; align-items:center; gap:16px; min-width:0; min-height:108px;
+  padding:19px 17px; border:1px solid var(--border); background:var(--bg);
+  color:var(--ink); text-decoration:none; transition:border-color .2s,background .2s,transform .2s;
 }
-.package-select-trigger::after { content: '+'; color: var(--red); font-size: 24px; line-height: 1; transition: transform .25s; }
-.package-select.open .package-select-trigger { border-color: var(--red); background: rgba(192,57,43,0.04); }
-.package-select.open .package-select-trigger::after { transform: rotate(45deg); }
-.package-select-options {
-  display: none; margin-top: 8px;
-  border: 1px solid var(--border-gold);
-  background: var(--surface);
-  box-shadow: 0 24px 60px rgba(0,0,0,0.12);
-  width: 100%;
-  box-sizing: border-box;
-  left: 0;
+.contact-direct-link:hover {border-color:var(--red);background:var(--surface);transform:translateY(-2px)}
+.contact-direct-link:focus-visible {outline:2px solid var(--red);outline-offset:3px}
+.contact-direct-icon {
+  width:48px;height:48px;flex:0 0 48px;display:grid;place-items:center;
+  color:var(--red);background:rgba(192,57,43,.055);border:1px solid rgba(192,57,43,.2)
 }
-.package-select.open .package-select-options { display: block; }
-.package-option {
-  width: 100%; display: block; padding: 15px 18px;
-  border: 0; border-bottom: 1px solid var(--border);
-  background: transparent; color: var(--ink);
-  font-family: 'Barlow Condensed', sans-serif; font-size: 18px;
-  font-weight: 800; letter-spacing: 3px; text-align: left; text-transform: uppercase;
-  cursor: none;
+.contact-direct-icon svg {width:24px;height:24px;display:block}
+.contact-direct-link--facebook .contact-direct-icon {color:var(--ink);background:rgba(15,15,15,.035);border-color:var(--border)}
+.contact-direct-copy {display:flex;flex-direction:column;gap:6px;min-width:0}
+.contact-direct-copy strong {font:800 22px/1 'Barlow Condensed',sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.contact-direct-copy small {font:500 12px/1.45 'Space Grotesk',sans-serif;color:var(--ink-mid);overflow-wrap:anywhere}
+.contact-direct-arrow {margin-left:auto;flex:0 0 auto;color:var(--red);font:700 22px/1 'Space Grotesk',sans-serif}
+.contact-direct-note {margin:17px 0 0;color:var(--ink-mid);font:500 12px/1.6 'Space Grotesk',sans-serif}
+.contact-direct-note a {color:var(--ink);text-underline-offset:3px}
+@media(max-width:680px) {
+  .contact-direct {max-width:460px;margin-top:34px}
+  .contact-direct-grid {grid-template-columns:1fr;gap:10px}
+  .contact-direct-link {min-height:86px;padding:14px;gap:13px}
+  .contact-direct-icon {width:44px;height:44px;flex-basis:44px}
+  .contact-direct-copy strong {font-size:20px}
+  .contact-direct-head {letter-spacing:.08em}
 }
-.package-option:last-child { border-bottom: 0; }
-.package-option:hover { background: rgba(192,57,43,0.06); color: var(--red); }
-
-.form-submit {
-  width: 100%; min-height: 56px; padding: 0 18px;
-  background: var(--red); color: #fff; border: 1px solid var(--red);
-  font-family: 'Space Grotesk', sans-serif; font-weight: 800;
-  font-size: 13px; letter-spacing: 3px; text-transform: uppercase;
-  cursor: none; transition: background .2s, transform .2s, box-shadow .2s, color .2s, border-color .2s;
-  border-radius: 10px;
-  box-shadow: 0 12px 40px rgba(192,57,43,0.2);
-}
-.form-submit:hover {
-  background: transparent; color: var(--red);
-  border-color: var(--red); transform: translateY(-2px);
-  box-shadow: 0 18px 50px rgba(192,57,43,0.15);
-}
-
+@media(prefers-reduced-motion:reduce){.contact-direct-link{transition:none}.contact-direct-link:hover{transform:none}}
 
 footer {
   border-top: 1px solid var(--border);
@@ -975,11 +942,6 @@ footer {
   /* CTA / FORM */
   .cta-section { padding: 72px 20px; }
   .cta-section .section-title { font-size: clamp(36px, 11vw, 56px); }
-  .form-wrap { padding: 24px 18px; margin: 36px 0 0; }
-  .form-wrap input { padding: 14px 16px; font-size: 12px; }
-  .package-select-trigger { padding: 14px 16px; font-size: 15px; }
-  .package-option { padding: 13px 16px; font-size: 15px; }
-  .form-submit { min-height: 50px; font-size: 12px; letter-spacing: 2px; }
 
   /* FOOTER */
   footer { flex-direction: column; gap: 10px; text-align: center; padding: 20px; }
@@ -1555,7 +1517,7 @@ footer {
 html, body { cursor: default !important; }
 .cur { display: none !important; }
 /* Native cursor only: keep the same arrow over interactive states. */
-a, button, .faq-q, .svc-card, .package-select-trigger, .package-option,
+a, button, .faq-q, .svc-card,
 [role="button"], [role="option"] {
   cursor: default !important;
 }
@@ -1646,31 +1608,6 @@ button:disabled, [aria-disabled="true"] { cursor: default !important; }
   color: #ffffff !important;
   border: 1px solid #1e3f7a !important;
 }
-
-/* CONTACT FORM HARDENING — 2026-09-07 */
-.form-error {
-  display: none;
-  margin: 4px 0 14px;
-  color: var(--red);
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: 11px;
-  font-weight: 700;
-  line-height: 1.5;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-}
-.form-error.is-visible { display: block; }
-.form-privacy {
-  margin: 14px 0 0;
-  color: var(--ink-faint);
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: 10px;
-  font-weight: 600;
-  line-height: 1.55;
-  letter-spacing: .06em;
-  text-transform: uppercase;
-}
-.form-privacy a { color: var(--ink-mid); text-underline-offset: 3px; }
 
 </style>
 </head>
@@ -1833,7 +1770,7 @@ button:disabled, [aria-disabled="true"] { cursor: default !important; }
     </div>
     <div class="faq-item">
       <div class="faq-q">Where does a project start?<div class="faq-icon">+</div></div>
-      <div class="faq-a">Start with the area closest to your need and use the contact form to tell us what you&rsquo;re working on. If the brief crosses disciplines, we define the right combination after the first review.</div>
+      <div class="faq-a">Start with the area closest to your need and contact us directly to tell us what you&rsquo;re working on. If the brief crosses disciplines, we define the right combination after the first review.</div>
     </div>
     <div class="faq-item">
       <div class="faq-q">Can existing material be refined?<div class="faq-icon">+</div></div>
@@ -1849,31 +1786,23 @@ button:disabled, [aria-disabled="true"] { cursor: default !important; }
 <section class="cta-section" id="contact">
   <div class="section-label">Contact Us</div>
   <h2 class="section-title">Power is not given<br><em>It is designed</em></h2>
-  <p class="contact-intro">Choose the area closest to your project and leave your email. We&rsquo;ll take it from there.</p>
+  <p class="contact-intro">Tell us what you are building. Choose your preferred channel and start a conversation directly with the studio.</p>
 
-  <div class="form-wrap reveal" id="contact-form-wrap">
-    <form id="contact-form" class="ml-block-form" action="https://assets.mailerlite.com/jsonp/2126552/forms/188607575467492469/subscribe" method="post" target="_blank" style="margin:0;">
-      <input type="email" id="f-email" name="fields[email]" placeholder="Your email address" aria-label="Email address" required autocomplete="email">
-      <div class="package-select" data-package-select>
-        <input type="hidden" name="fields[requested_service]" id="f-service" value="">
-        <button class="package-select-trigger" type="button" aria-label="Select a service" aria-haspopup="listbox" aria-expanded="false">Select a service</button>
-        <div class="package-select-options" role="listbox" aria-label="Available services">
-          <button class="package-option" type="button" role="option" data-value="DOBERMAN BRANDING">Doberman Branding</button>
-          <button class="package-option" type="button" role="option" data-value="DIGITAL DESIGN">Digital Design</button>
-          <button class="package-option" type="button" role="option" data-value="LANDSCAPING">Landscaping</button>
-          <button class="package-option" type="button" role="option" data-value="OBSIDIAN LINE">Obsidian Line</button>
-        </div>
-      </div>
-      <input type="hidden" name="ml-submit" value="1">
-      <input type="hidden" name="anticsrf" value="true">
-      <button type="submit" class="form-submit" id="f-submit">Start a conversation</button>
-      <div class="form-error" id="form-error" role="alert" aria-live="polite"></div>
-      <p class="form-privacy">This enquiry is processed through MailerLite. <a href="privacy.html">Privacy</a></p>
-    </form>
-    <div id="form-thank-you" style="display:none; text-align:center; padding: 20px 0;">
-      <div style="font-family:'Barlow Condensed',sans-serif; font-size:32px; font-weight:900; letter-spacing:2px; color:var(--ink); margin-bottom:12px;">THANK YOU</div>
-      <div style="font-family:'Space Grotesk',sans-serif; font-size:13px; color:var(--ink-mid); letter-spacing:1px; line-height:1.7; text-transform:uppercase;">Thanks for your enquiry.<br>We&rsquo;ll get back to you within two business days.</div>
+  <div class="contact-direct" aria-label="Direct contact channels">
+    <div class="contact-direct-head"><strong>Direct contact</strong><span>Choose your channel</span></div>
+    <div class="contact-direct-grid">
+      <a class="contact-direct-link contact-direct-link--email" href="mailto:kristina.rdsc@gmail.com?subject=LIONSIGN%20Studio%20%E2%80%94%20Project%20enquiry">
+        <span class="contact-direct-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.2" y="4.5" width="19.6" height="15" rx="1.5"/><path d="m3 6 9 6.7L21 6"/></svg></span>
+        <span class="contact-direct-copy"><strong>Email us</strong><small>kristina.rdsc@gmail.com</small></span>
+        <span class="contact-direct-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="contact-direct-link contact-direct-link--facebook" href="https://www.facebook.com/kristina.radosavljevic" target="_blank" rel="noopener noreferrer">
+        <span class="contact-direct-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M14.25 21v-8h2.7l.4-3.15h-3.1V7.85c0-.9.25-1.5 1.55-1.5h1.65V3.52A22 22 0 0 0 15 3.4c-2.65 0-4.45 1.6-4.45 4.55v1.9H7.6V13h2.95v8h3.7z"/></svg></span>
+        <span class="contact-direct-copy"><strong>Find us on Facebook</strong><small>Kristina Radosavljević</small></span>
+        <span class="contact-direct-arrow" aria-hidden="true">↗</span>
+      </a>
     </div>
+    <p class="contact-direct-note">Email opens your mail app; Facebook opens our profile. No form required. <a href="privacy.html">Privacy</a></p>
   </div>
 </section>
 
@@ -1915,64 +1844,6 @@ const observer = new IntersectionObserver(entries => {
   });
 }, { threshold: 0.12 });
 document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-// Package select dropdown
-document.querySelectorAll('[data-package-select]').forEach(select => {
-  const trigger = select.querySelector('.package-select-trigger');
-  const input   = select.querySelector('input[type="hidden"]');
-  const options = select.querySelectorAll('.package-option');
-
-  trigger.addEventListener('click', () => {
-    const isOpen = select.classList.toggle('open');
-    trigger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-  });
-  options.forEach(option => {
-    option.addEventListener('click', () => {
-      input.value = option.dataset.value;
-      trigger.textContent = option.dataset.value;
-      select.classList.remove('open');
-      trigger.setAttribute('aria-expanded', 'false');
-    });
-  });
-  document.addEventListener('click', event => {
-    if (select.contains(event.target)) return;
-    select.classList.remove('open');
-    trigger.setAttribute('aria-expanded', 'false');
-  });
-});
-
-// Contact form — native validation + authoritative MailerLite POST.
-// We deliberately avoid no-cors fetch: an opaque response cannot prove server acceptance.
-const contactForm = document.getElementById('contact-form');
-if (contactForm) {
-  contactForm.addEventListener('submit', event => {
-    const emailInput = document.getElementById('f-email');
-    const serviceInput = document.getElementById('f-service');
-    const serviceTrigger = document.querySelector('[data-package-select] .package-select-trigger');
-    const errorBox = document.getElementById('form-error');
-
-    errorBox.textContent = '';
-    errorBox.classList.remove('is-visible');
-
-    if (!emailInput.checkValidity()) {
-      event.preventDefault();
-      emailInput.reportValidity();
-      emailInput.focus();
-      return;
-    }
-    if (!serviceInput.value.trim()) {
-      event.preventDefault();
-      errorBox.textContent = 'Please select a service.';
-      errorBox.classList.add('is-visible');
-      serviceTrigger.focus();
-      return;
-    }
-    if (!navigator.onLine) {
-      event.preventDefault();
-      errorBox.textContent = 'You appear to be offline. Please reconnect and try again.';
-      errorBox.classList.add('is-visible');
-    }
-  });
-}
 </script>
 
 </body>
