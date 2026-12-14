@@ -235,17 +235,17 @@
     </div>
     <div class="contact-links" aria-label="Canali di contatto diretti">
       <div class="contact-links-header"><strong>CONTATTO DIRETTO</strong><span>Scegli il tuo canale</span></div>
-      <a class="contact-action contact-action--email" href="mailto:kristina.rdsc@gmail.com?subject=Il%20Giardino%20del%20Fico%20%E2%80%94%20Richiesta%20di%20progetto" aria-label="Scrivi a kristina.rdsc@gmail.com">
+      <a class="contact-action contact-action--email" data-contact-channel="email" data-studio-email="garden" href="mailto:kristina.rdsc@gmail.com?subject=Il%20Giardino%20del%20Fico%20%E2%80%94%20Richiesta%20di%20progetto" aria-label="Scrivi a kristina.rdsc@gmail.com">
         <span class="contact-action-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.2" y="4.5" width="19.6" height="15" rx="1.5"/><path d="m3 6 9 6.7L21 6"/></svg></span>
-        <span class="contact-action-body"><strong>Scrivici via email</strong><small>kristina.rdsc@gmail.com</small></span>
+        <span class="contact-action-body"><strong>Scrivici via email</strong><small data-studio-email-label>kristina.rdsc@gmail.com</small></span>
         <span class="contact-action-arrow" aria-hidden="true">↗</span>
       </a>
-      <a class="contact-action contact-action--facebook" href="https://www.facebook.com/kristina.radosavljevic" target="_blank" rel="noopener noreferrer" aria-label="Apri Facebook di Kristina Radosavljević">
+      <a class="contact-action contact-action--facebook" href="https://m.me/kristina.radosavljevic" data-contact-channel="messenger" target="_blank" rel="noopener noreferrer" aria-label="Apri Messenger di Kristina Radosavljević">
         <span class="contact-action-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M14.25 21v-8h2.7l.4-3.15h-3.1V7.85c0-.9.25-1.5 1.55-1.5h1.65V3.52A22 22 0 0 0 15 3.4c-2.65 0-4.45 1.6-4.45 4.55v1.9H7.6V13h2.95v8h3.7z"/></svg></span>
-        <span class="contact-action-body"><strong>Scrivici su Facebook</strong><small>Kristina Radosavljević</small></span>
+        <span class="contact-action-body"><strong>Scrivici su Messenger</strong><small>Kristina Radosavljević</small></span>
         <span class="contact-action-arrow" aria-hidden="true">↗</span>
       </a>
-      <p class="contact-note">L’email apre la tua applicazione di posta; Facebook apre il profilo indicato. Non è necessario compilare alcun modulo.</p>
+      <p class="contact-note">L’email apre la tua applicazione di posta; Messenger apre la conversazione privata. Se non disponibile, <a href="https://www.facebook.com/kristina.radosavljevic" target="_blank" rel="noopener noreferrer" data-contact-channel="facebook_fallback">apri il profilo Facebook</a>. Non è necessario compilare alcun modulo.</p>
     </div>
   </div>
 </section>
@@ -262,4 +262,5 @@
   choose(0);
 })();
 </script>
+<script defer src="/assets/studio-contact.js"></script>
 </body></html>

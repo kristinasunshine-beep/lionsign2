@@ -811,7 +811,7 @@ section { padding: 100px 80px; position: relative; box-sizing: border-box; }
 
 /* DIRECT CONTACT — LIONSIGN / no form or external submission service */
 .contact-direct {
-  position: relative; width: 100%; max-width: 760px; margin: 48px auto 0;
+  position: relative; width: 100%; max-width: 960px; margin: 48px auto 0;
   text-align: left;
 }
 .contact-direct-head {
@@ -834,11 +834,14 @@ section { padding: 100px 80px; position: relative; box-sizing: border-box; }
   color:var(--red);background:rgba(192,57,43,.055);border:1px solid rgba(192,57,43,.2)
 }
 .contact-direct-icon svg {width:24px;height:24px;display:block}
-.contact-direct-link--facebook .contact-direct-icon {color:var(--ink);background:rgba(15,15,15,.035);border-color:var(--border)}
+.contact-direct-link--messenger .contact-direct-icon {color:var(--ink);background:rgba(15,15,15,.035);border-color:var(--border)}
 .contact-direct-copy {display:flex;flex-direction:column;gap:6px;min-width:0}
 .contact-direct-copy strong {font:800 22px/1 'Barlow Condensed',sans-serif;letter-spacing:.06em;text-transform:uppercase}
 .contact-direct-copy small {font:500 12px/1.45 'Space Grotesk',sans-serif;color:var(--ink-mid);overflow-wrap:anywhere}
 .contact-direct-arrow {margin-left:auto;flex:0 0 auto;color:var(--red);font:700 22px/1 'Space Grotesk',sans-serif}
+.contact-direct-link--consult {grid-column:1/-1;min-height:90px;border-left:3px solid var(--red)}
+.contact-direct-link--consult .contact-direct-icon {color:var(--red)}
+.contact-direct-link--consult .contact-direct-copy strong {font-size:25px}
 .contact-direct-note {margin:17px 0 0;color:var(--ink-mid);font:500 12px/1.6 'Space Grotesk',sans-serif}
 .contact-direct-note a {color:var(--ink);text-underline-offset:3px}
 @media(max-width:680px) {
@@ -1791,18 +1794,23 @@ button:disabled, [aria-disabled="true"] { cursor: default !important; }
   <div class="contact-direct" aria-label="Direct contact channels">
     <div class="contact-direct-head"><strong>Direct contact</strong><span>Choose your channel</span></div>
     <div class="contact-direct-grid">
-      <a class="contact-direct-link contact-direct-link--email" href="mailto:kristina.rdsc@gmail.com?subject=LIONSIGN%20Studio%20%E2%80%94%20Project%20enquiry">
+      <a class="contact-direct-link contact-direct-link--email" data-contact-channel="email" data-studio-email="project" href="mailto:kristina.rdsc@gmail.com?subject=LIONSIGN%20Studio%20%E2%80%94%20Project%20enquiry">
         <span class="contact-direct-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.2" y="4.5" width="19.6" height="15" rx="1.5"/><path d="m3 6 9 6.7L21 6"/></svg></span>
-        <span class="contact-direct-copy"><strong>Email us</strong><small>kristina.rdsc@gmail.com</small></span>
+        <span class="contact-direct-copy"><strong>Direct email</strong><small data-studio-email-label>kristina.rdsc@gmail.com</small></span>
         <span class="contact-direct-arrow" aria-hidden="true">↗</span>
       </a>
-      <a class="contact-direct-link contact-direct-link--facebook" href="https://www.facebook.com/kristina.radosavljevic" target="_blank" rel="noopener noreferrer">
-        <span class="contact-direct-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M14.25 21v-8h2.7l.4-3.15h-3.1V7.85c0-.9.25-1.5 1.55-1.5h1.65V3.52A22 22 0 0 0 15 3.4c-2.65 0-4.45 1.6-4.45 4.55v1.9H7.6V13h2.95v8h3.7z"/></svg></span>
-        <span class="contact-direct-copy"><strong>Find us on Facebook</strong><small>Kristina Radosavljević</small></span>
+      <a class="contact-direct-link contact-direct-link--messenger" data-contact-channel="messenger" href="https://m.me/kristina.radosavljevic" target="_blank" rel="noopener noreferrer">
+        <span class="contact-direct-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 3C6.8 3 3 6.6 3 11.4c0 2.7 1.2 4.9 3.2 6.5V21l3.1-1.7c.9.3 1.8.4 2.7.4 5.2 0 9-3.6 9-8.3S17.2 3 12 3Z"/><path d="m7 14 4-5 3 3 3-3-4 5-3-3-3 3Z" fill="currentColor" stroke="none"/></svg></span>
+        <span class="contact-direct-copy"><strong>Messenger</strong><small>Start a private conversation</small></span>
+        <span class="contact-direct-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="contact-direct-link contact-direct-link--consult" data-contact-channel="consultation_request" data-studio-booking href="mailto:kristina.rdsc@gmail.com?subject=LIONSIGN%20Studio%20%E2%80%94%20Private%20consultation%20request&amp;body=Hello%20LIONSIGN%2C%0A%0AI%20would%20like%20to%20arrange%20a%20private%20consultation.%0A%0AProject%20type%3A%0APreferred%20date%20and%20time%20%28including%20time%20zone%29%3A%0A">
+        <span class="contact-direct-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="1"/><path d="M7 3v4M17 3v4M3 10h18M8 15h3m3 0h2"/></svg></span>
+        <span class="contact-direct-copy"><strong data-booking-label>Request a private consultation</strong><small data-booking-detail>30-minute introductory call · arranged by email</small></span>
         <span class="contact-direct-arrow" aria-hidden="true">↗</span>
       </a>
     </div>
-    <p class="contact-direct-note">Email opens your mail app; Facebook opens our profile. No form required. <a href="privacy.html">Privacy</a></p>
+    <p class="contact-direct-note">Email opens your mail app; Messenger opens a private chat. If unavailable, <a href="https://www.facebook.com/kristina.radosavljevic" target="_blank" rel="noopener noreferrer" data-contact-channel="facebook_fallback">open our Facebook profile</a>. <a href="privacy.html">Privacy</a></p>
   </div>
 </section>
 
@@ -1846,5 +1854,6 @@ const observer = new IntersectionObserver(entries => {
 document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 </script>
 
+<script defer src="/assets/studio-contact.js"></script>
 </body>
 </html>
